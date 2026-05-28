@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Responsável - Fazenda do Futuro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar-container">
+            <div class="logo">
+                <i class="fa-solid fa-seedling"></i> Agro<span>Responsável</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#inicio">Início</a>
+                <a href="#tecnologias">Tecnologias</a>
+                <a href="#simulador">Simulador</a>
+                <a href="#sobre">Sobre</a>
+            </nav>
+            <button class="menu-toggle" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1 class="efeito-digitar">Agro Forte, Futuro Responsável</h1>
+            <p>Descubra como a tecnologia e a sustentabilidade transformam o campo para alimentar o amanhã.</p>
+            <a href="#simulador" class="btn-principal">Testar o Simulador</a>
+        </div>
+    </section>
+
+    <section id="tecnologias" class="secao-container">
+        <div class="titulo-secao">
+            <h2>Tecnologia que Protege</h2>
+            <p>O Agro Forte utiliza inovação para produzir mais respeitando a natureza.</p>
+        </div>
+
+        <div class="cards-grid">
+            <div class="card-tech">
+                <div class="card-icon"><i class="fa-solid fa-helicopter"></i></div>
+                <h3>Drones de Precisão</h3>
+                <p>Mapeiam a lavoura e aplicam recursos apenas onde é necessário, reduzindo o desperdício de água e insumos.</p>
+            </div>
+            <div class="card-tech">
+                <div class="card-icon"><i class="fa-solid fa-solar-panel"></i></div>
+                <h3>Energia Limpa</h3>
+                <p>Uso de painéis solares e biomassa para gerar a energia que move tratores e sistemas de irrigação modernos.</p>
+            </div>
+            <div class="card-tech">
+                <div class="card-icon"><i class="fa-solid fa-droplet-slash"></i></div>
+                <h3>Manejo de Água</h3>
+                <p>Sistemas inteligentes de gotejamento que calculam a umidade do solo, evitando qualquer tipo de desperdício.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="simulador" class="secao-container simulador-bg">
+        <div class="titulo-secao">
+            <h2>Simulador: O Produtor do Futuro</h2>
+            <p>Tome decisões estratégicas e veja se sua fazenda consegue ser Forte e Responsável!</p>
+        </div>
+
+        <div class="simulador-box">
+            <div class="status-barras">
+                <div class="barra-item">
+                    <span><i class="fa-solid fa-chart-line"></i> Produtividade:</span>
+                    <div class="barra-progresso"><div id="barra-prod" style="width: 50%;"></div></div>
+                </div>
+                <div class="barra-item">
+                    <span><i class="fa-solid fa-leaf"></i> Sustentabilidade:</span>
+                    <div class="barra-progresso"><div id="barra-sust" style="width: 50%;"></div></div>
+                </div>
+            </div>
+
+            <div class="painel-decisao">
+                <h3 id="pergunta-texto">Carregando desafio...</h3>
+                <div class="botoes-decisao">
+                    <button class="btn-opcao" id="btn-opcao1">Opção A</button>
+                    <button class="btn-opcao" id="btn-opcao2">Opção B</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Agro Forte e Futuro Responsável. Desenvolvido para fins educativos.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
